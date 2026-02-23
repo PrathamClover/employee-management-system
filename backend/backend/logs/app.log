@@ -1,3 +1,1195 @@
 2026-02-17 11:11:14.169 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
 2026-02-17 11:11:14.232 INFO  [main] c.e.EmployeeManagementApplication - Starting EmployeeManagementApplication using Java 20.0.1 with PID 8156 (D:\clover3\employee-management-system\backend\target\classes started by Admin in D:\clover3\employee-management-system\backend)
 2026-02-17 11:11:14.233 INFO  [main] c.e.EmployeeManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-17 11:11:15.219 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-17 11:11:15.315 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 76 ms. Found 2 JPA repository interfaces.
+2026-02-17 11:11:16.180 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-17 11:11:16.194 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-17 11:11:16.198 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-17 11:11:16.199 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-02-17 11:11:16.304 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-17 11:11:16.307 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2013 ms
+2026-02-17 11:11:16.468 DEBUG [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Building JPA container EntityManagerFactory for persistence unit 'default'
+2026-02-17 11:11:16.495 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-17 11:11:16.593 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-02-17 11:11:16.670 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-17 11:11:17.024 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-17 11:11:17.066 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-17 11:11:17.359 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f402027
+2026-02-17 11:11:17.362 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-17 11:11:17.475 WARN  [main] org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-17 11:11:18.936 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-17 11:11:19.111 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-17 11:11:19.218 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.271 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.371 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.485 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.573 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.576 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.579 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.785 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.812 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.835 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.838 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:19.906 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-17 11:11:19.933 WARN  [main] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: a2ed79c5-b237-481f-9921-e7bb2c6866f5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-02-17 11:11:20.377 INFO  [main] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@23a78d2e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@20724c21, org.springframework.security.web.context.SecurityContextHolderFilter@1fb379e4, org.springframework.security.web.header.HeaderWriterFilter@62aefc75, org.springframework.web.filter.CorsFilter@60658389, org.springframework.security.web.authentication.logout.LogoutFilter@5b977aaa, com.employeemanagement.filter.EncryptedRequestFilter@69c6e5, com.employeemanagement.config.JwtFilter@65fa56f7, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@67b1c3af, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2e243122, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@c0cb9c2, org.springframework.security.web.session.SessionManagementFilter@76ccde41, org.springframework.security.web.access.ExceptionTranslationFilter@2f83467, org.springframework.security.web.access.intercept.AuthorizationFilter@6dcdc378]
+2026-02-17 11:11:20.675 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-17 11:11:20.725 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-02-17 11:11:20.738 INFO  [main] c.e.EmployeeManagementApplication - Started EmployeeManagementApplication in 7.315 seconds (process running for 7.822)
+2026-02-17 11:11:20.745 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:20.927 DEBUG [main] org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    limit
+        ?
+2026-02-17 11:11:20.947 DEBUG [main] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:20.948 DEBUG [main] org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    limit
+        ?
+2026-02-17 11:11:57.550 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-17 11:11:57.550 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-17 11:11:57.553 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-17 11:11:57.659 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Incoming request: POST /api/auth/login
+2026-02-17 11:11:57.660 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Public endpoint access: /api/auth/login
+2026-02-17 11:11:57.665 WARN  [http-nio-8080-exec-2] o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-02-17 11:11:57.688 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:11:57.862 INFO  [http-nio-8080-exec-2] c.e.controller.AuthController - Login attempt for username: admin
+2026-02-17 11:11:57.863 INFO  [http-nio-8080-exec-2] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:11:57.883 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:11:57.906 INFO  [http-nio-8080-exec-2] c.e.service.UserService - Service: validate password
+2026-02-17 11:11:58.105 INFO  [http-nio-8080-exec-2] c.e.controller.AuthController - Login successful for username: admin role: ADMIN
+2026-02-17 11:11:58.211 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:11:58.244 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:11:58.343 INFO  [http-nio-8080-exec-4] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:11:58.343 DEBUG [http-nio-8080-exec-4] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:11:58.345 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:11:58.350 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:11:58.354 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:11:58.357 INFO  [http-nio-8080-exec-4] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:11:58.357 INFO  [http-nio-8080-exec-4] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:11:58.366 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(450630172<open>)] for JPA transaction
+2026-02-17 11:11:58.367 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:11:58.376 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@1924507022 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:11:58.384 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@7319520d]
+2026-02-17 11:11:58.411 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:11:58.448 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:11:58.450 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(450630172<open>)]
+2026-02-17 11:11:58.455 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1924507022 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:11:58.457 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:11:58.482 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.496 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.499 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.502 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.505 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.511 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.514 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.518 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.522 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:11:58.527 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.077 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:12:01.101 INFO  [http-nio-8080-exec-5] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:01.101 DEBUG [http-nio-8080-exec-5] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:01.106 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:01.112 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:01.121 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.123 INFO  [http-nio-8080-exec-5] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:12:01.123 INFO  [http-nio-8080-exec-5] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:12:01.125 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(1153247107<open>)] for JPA transaction
+2026-02-17 11:12:01.128 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:01.131 DEBUG [http-nio-8080-exec-5] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@468429494 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:01.133 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@75adca9a]
+2026-02-17 11:12:01.138 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:12:01.157 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:01.160 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(1153247107<open>)]
+2026-02-17 11:12:01.164 DEBUG [http-nio-8080-exec-5] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@468429494 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:01.166 DEBUG [http-nio-8080-exec-5] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:01.169 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.173 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.183 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.187 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.191 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.195 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.199 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.203 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.207 DEBUG [http-nio-8080-exec-5] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:01.212 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.248 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:01.249 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:01.250 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:01.248 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:01.250 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:01.250 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:01.251 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:01.250 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:01.251 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:01.251 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:01.268 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.268 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.268 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.268 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.268 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.279 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.287 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.293 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.299 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:01.301 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:12.212 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:12:12.236 INFO  [http-nio-8080-exec-1] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:12.237 DEBUG [http-nio-8080-exec-1] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:12.243 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:12.249 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:12.252 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:12.252 INFO  [http-nio-8080-exec-1] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:12:12.254 INFO  [http-nio-8080-exec-1] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:12:12.254 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(1633488533<open>)] for JPA transaction
+2026-02-17 11:12:12.254 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:12.258 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@1121748349 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:12.263 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@4ca20e12]
+2026-02-17 11:12:12.266 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:12:12.278 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:12.278 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(1633488533<open>)]
+2026-02-17 11:12:12.280 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1121748349 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:12.282 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:12.283 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.287 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.292 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.295 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.298 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.303 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.307 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.310 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.314 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:12.318 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.051 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:12:17.084 INFO  [http-nio-8080-exec-2] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:17.085 DEBUG [http-nio-8080-exec-2] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:17.087 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:17.093 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:17.096 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.096 INFO  [http-nio-8080-exec-2] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:12:17.097 INFO  [http-nio-8080-exec-2] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:12:17.097 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(1808293300<open>)] for JPA transaction
+2026-02-17 11:12:17.097 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:17.097 DEBUG [http-nio-8080-exec-2] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@49127649 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:17.100 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@1eebd386]
+2026-02-17 11:12:17.102 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:12:17.111 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:17.111 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(1808293300<open>)]
+2026-02-17 11:12:17.112 DEBUG [http-nio-8080-exec-2] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@49127649 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:17.114 DEBUG [http-nio-8080-exec-2] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:17.116 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.118 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.124 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.128 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.131 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.134 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.137 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.142 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.146 DEBUG [http-nio-8080-exec-2] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:17.150 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.163 INFO  [http-nio-8080-exec-3] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:17.165 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:17.165 INFO  [http-nio-8080-exec-3] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:17.167 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:17.168 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:17.168 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:17.171 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:17.171 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:17.172 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:17.176 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.181 DEBUG [http-nio-8080-exec-3] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.182 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:17.185 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.186 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.187 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.202 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.218 DEBUG [http-nio-8080-exec-3] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.232 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.235 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:17.250 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:24.612 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Incoming request: GET /api/employees/5
+2026-02-17 11:12:24.636 INFO  [http-nio-8080-exec-6] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:24.638 DEBUG [http-nio-8080-exec-6] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:24.641 DEBUG [http-nio-8080-exec-6] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:24.649 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:24.656 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:24.659 INFO  [http-nio-8080-exec-6] c.e.controller.EmployeeController - Fetching employee by id: 5
+2026-02-17 11:12:24.659 INFO  [http-nio-8080-exec-6] c.e.service.EmployeeService - Service: get employee by id: 5
+2026-02-17 11:12:24.662 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(936741373<open>)] for JPA transaction
+2026-02-17 11:12:24.662 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:24.664 DEBUG [http-nio-8080-exec-6] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@39147789 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:24.666 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@28dfac57]
+2026-02-17 11:12:24.681 DEBUG [http-nio-8080-exec-6] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0 
+    where
+        e1_0.id=?
+2026-02-17 11:12:24.685 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:24.685 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(936741373<open>)]
+2026-02-17 11:12:24.689 DEBUG [http-nio-8080-exec-6] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@39147789 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:24.690 DEBUG [http-nio-8080-exec-6] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:24.696 DEBUG [http-nio-8080-exec-6] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:24.699 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:24.709 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:24.711 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:24.715 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:24.722 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.457 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Incoming request: PUT /api/employees/5
+2026-02-17 11:12:29.481 INFO  [http-nio-8080-exec-1] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:29.481 DEBUG [http-nio-8080-exec-1] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:29.484 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:29.491 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:29.567 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.618 INFO  [http-nio-8080-exec-1] c.e.controller.EmployeeController - Updating employee id: 5
+2026-02-17 11:12:29.620 INFO  [http-nio-8080-exec-1] c.e.service.EmployeeService - Service: update employee id: 5
+2026-02-17 11:12:29.622 INFO  [http-nio-8080-exec-1] c.e.service.EmployeeService - Service: get employee by id: 5
+2026-02-17 11:12:29.622 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(307096903<open>)] for JPA transaction
+2026-02-17 11:12:29.622 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:29.623 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@1445723511 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:29.625 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@35704a90]
+2026-02-17 11:12:29.626 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0 
+    where
+        e1_0.id=?
+2026-02-17 11:12:29.629 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:29.630 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(307096903<open>)]
+2026-02-17 11:12:29.633 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1445723511 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:29.634 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:29.636 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(307096903<open>)] for JPA transaction
+2026-02-17 11:12:29.636 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.save]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-02-17 11:12:29.639 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@59269089]
+2026-02-17 11:12:29.650 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:29.650 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(307096903<open>)]
+2026-02-17 11:12:29.715 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    update
+        employees 
+    set
+        addr1=?,
+        addr2=?,
+        city=?,
+        pin=?,
+        state=?,
+        address_proof_path=?,
+        address_proof_type=?,
+        birthdate=?,
+        created_at=?,
+        employee_name=?,
+        gender=?,
+        pan=?,
+        profile_pic_path=?,
+        updated_at=? 
+    where
+        id=?
+2026-02-17 11:12:29.760 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    delete 
+    from
+        employee_hobbies 
+    where
+        employee_id=?
+2026-02-17 11:12:29.774 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    insert 
+    into
+        employee_hobbies
+        (employee_id, hobby) 
+    values
+        (?, ?)
+2026-02-17 11:12:29.795 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:29.795 INFO  [http-nio-8080-exec-1] c.e.controller.EmployeeController - Updated employee id: 5
+2026-02-17 11:12:29.798 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.825 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:12:29.850 INFO  [http-nio-8080-exec-1] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:29.850 DEBUG [http-nio-8080-exec-1] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:29.855 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:29.860 INFO  [http-nio-8080-exec-1] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:29.862 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.863 INFO  [http-nio-8080-exec-1] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:12:29.863 INFO  [http-nio-8080-exec-1] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:12:29.864 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(1275889009<open>)] for JPA transaction
+2026-02-17 11:12:29.864 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:29.864 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@2116897051 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:29.867 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@17f32c69]
+2026-02-17 11:12:29.872 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:12:29.879 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:29.880 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(1275889009<open>)]
+2026-02-17 11:12:29.882 DEBUG [http-nio-8080-exec-1] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@2116897051 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:29.884 DEBUG [http-nio-8080-exec-1] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:29.887 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.890 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.893 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.897 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.901 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.906 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.910 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.914 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.916 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:29.921 DEBUG [http-nio-8080-exec-1] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.932 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:29.933 INFO  [http-nio-8080-exec-2] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:29.933 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:29.934 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:29.935 INFO  [http-nio-8080-exec-10] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:29.933 INFO  [http-nio-8080-exec-3] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:29.934 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:29.934 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:29.936 INFO  [http-nio-8080-exec-3] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:29.942 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.939 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:29.944 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.942 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.944 DEBUG [http-nio-8080-exec-3] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.949 DEBUG [http-nio-8080-exec-10] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.962 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.963 DEBUG [http-nio-8080-exec-2] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.976 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.983 DEBUG [http-nio-8080-exec-3] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:29.993 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:46.100 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Incoming request: GET /api/employees/1
+2026-02-17 11:12:46.111 INFO  [http-nio-8080-exec-8] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:46.112 DEBUG [http-nio-8080-exec-8] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:46.115 DEBUG [http-nio-8080-exec-8] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:46.121 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:46.123 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:46.124 INFO  [http-nio-8080-exec-8] c.e.controller.EmployeeController - Fetching employee by id: 1
+2026-02-17 11:12:46.124 INFO  [http-nio-8080-exec-8] c.e.service.EmployeeService - Service: get employee by id: 1
+2026-02-17 11:12:46.124 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(2080804519<open>)] for JPA transaction
+2026-02-17 11:12:46.124 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:46.124 DEBUG [http-nio-8080-exec-8] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@595144496 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:46.126 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@24298b39]
+2026-02-17 11:12:46.127 DEBUG [http-nio-8080-exec-8] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0 
+    where
+        e1_0.id=?
+2026-02-17 11:12:46.132 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:46.132 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(2080804519<open>)]
+2026-02-17 11:12:46.134 DEBUG [http-nio-8080-exec-8] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@595144496 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:46.136 DEBUG [http-nio-8080-exec-8] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:46.137 DEBUG [http-nio-8080-exec-8] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:46.140 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:46.148 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:46.148 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:46.151 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:46.162 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:49.979 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Incoming request: PUT /api/employees/1
+2026-02-17 11:12:50.007 INFO  [http-nio-8080-exec-4] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:50.010 DEBUG [http-nio-8080-exec-4] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:50.013 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:50.024 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:50.054 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.058 INFO  [http-nio-8080-exec-4] c.e.controller.EmployeeController - Updating employee id: 1
+2026-02-17 11:12:50.058 INFO  [http-nio-8080-exec-4] c.e.service.EmployeeService - Service: update employee id: 1
+2026-02-17 11:12:50.059 INFO  [http-nio-8080-exec-4] c.e.service.EmployeeService - Service: get employee by id: 1
+2026-02-17 11:12:50.060 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(840046240<open>)] for JPA transaction
+2026-02-17 11:12:50.060 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:50.060 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@257520511 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:50.063 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@4a25d46c]
+2026-02-17 11:12:50.065 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0 
+    where
+        e1_0.id=?
+2026-02-17 11:12:50.071 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:50.071 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(840046240<open>)]
+2026-02-17 11:12:50.073 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@257520511 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:50.075 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:50.076 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(840046240<open>)] for JPA transaction
+2026-02-17 11:12:50.077 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.save]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+2026-02-17 11:12:50.078 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@66071b55]
+2026-02-17 11:12:50.079 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:50.080 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(840046240<open>)]
+2026-02-17 11:12:50.084 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    update
+        employees 
+    set
+        addr1=?,
+        addr2=?,
+        city=?,
+        pin=?,
+        state=?,
+        address_proof_path=?,
+        address_proof_type=?,
+        birthdate=?,
+        created_at=?,
+        employee_name=?,
+        gender=?,
+        pan=?,
+        profile_pic_path=?,
+        updated_at=? 
+    where
+        id=?
+2026-02-17 11:12:50.090 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    delete 
+    from
+        employee_hobbies 
+    where
+        employee_id=?
+2026-02-17 11:12:50.093 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    insert 
+    into
+        employee_hobbies
+        (employee_id, hobby) 
+    values
+        (?, ?)
+2026-02-17 11:12:50.103 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:50.103 INFO  [http-nio-8080-exec-4] c.e.controller.EmployeeController - Updated employee id: 1
+2026-02-17 11:12:50.105 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.126 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Incoming request: GET /api/employees
+2026-02-17 11:12:50.144 INFO  [http-nio-8080-exec-4] c.e.service.UserService - Service: find user by username: admin
+2026-02-17 11:12:50.144 DEBUG [http-nio-8080-exec-4] o.s.o.j.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler - Creating new EntityManager for shared EntityManager invocation
+2026-02-17 11:12:50.151 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2026-02-17 11:12:50.157 INFO  [http-nio-8080-exec-4] c.e.config.JwtFilter - Authenticated user: admin with role: ADMIN
+2026-02-17 11:12:50.160 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.160 INFO  [http-nio-8080-exec-4] c.e.controller.EmployeeController - Fetching all employees
+2026-02-17 11:12:50.161 INFO  [http-nio-8080-exec-4] c.e.service.EmployeeService - Service: get all employees
+2026-02-17 11:12:50.161 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Found thread-bound EntityManager [SessionImpl(1576307002<open>)] for JPA transaction
+2026-02-17 11:12:50.161 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findAll]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+2026-02-17 11:12:50.161 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Setting JDBC Connection [HikariProxyConnection@669240470 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027] read-only
+2026-02-17 11:12:50.165 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@6465d9e]
+2026-02-17 11:12:50.172 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        e1_0.id,
+        e1_0.addr1,
+        e1_0.addr2,
+        e1_0.city,
+        e1_0.pin,
+        e1_0.state,
+        e1_0.address_proof_path,
+        e1_0.address_proof_type,
+        e1_0.birthdate,
+        e1_0.created_at,
+        e1_0.employee_name,
+        e1_0.gender,
+        e1_0.pan,
+        e1_0.profile_pic_path,
+        e1_0.updated_at 
+    from
+        employees e1_0
+2026-02-17 11:12:50.179 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Initiating transaction commit
+2026-02-17 11:12:50.179 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Committing JPA transaction on EntityManager [SessionImpl(1576307002<open>)]
+2026-02-17 11:12:50.181 DEBUG [http-nio-8080-exec-4] o.s.jdbc.datasource.DataSourceUtils - Resetting read-only flag of JDBC Connection [HikariProxyConnection@669240470 wrapping com.mysql.cj.jdbc.ConnectionImpl@4f402027]
+2026-02-17 11:12:50.183 DEBUG [http-nio-8080-exec-4] o.s.orm.jpa.JpaTransactionManager - Not closing pre-bound JPA EntityManager after transaction
+2026-02-17 11:12:50.188 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.190 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.194 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.197 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.204 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.208 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.210 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.214 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.220 DEBUG [http-nio-8080-exec-4] org.hibernate.SQL - 
+    select
+        h1_0.employee_id,
+        h1_0.hobby 
+    from
+        employee_hobbies h1_0 
+    where
+        h1_0.employee_id=?
+2026-02-17 11:12:50.224 DEBUG [http-nio-8080-exec-4] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.236 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:50.237 INFO  [http-nio-8080-exec-5] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225171099.png
+2026-02-17 11:12:50.242 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.243 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:50.244 INFO  [http-nio-8080-exec-8] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225140941.png
+2026-02-17 11:12:50.246 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:50.246 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:50.246 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Incoming request: GET /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:50.247 INFO  [http-nio-8080-exec-7] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770353756371.jpeg
+2026-02-17 11:12:50.247 INFO  [http-nio-8080-exec-6] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770225232844.png
+2026-02-17 11:12:50.248 INFO  [http-nio-8080-exec-9] c.e.config.JwtFilter - Public endpoint access: /api/uploads/profile_1770265533782.png
+2026-02-17 11:12:50.251 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.255 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.257 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.257 DEBUG [http-nio-8080-exec-5] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.259 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Opening JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.260 DEBUG [http-nio-8080-exec-7] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.271 DEBUG [http-nio-8080-exec-9] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.276 DEBUG [http-nio-8080-exec-6] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
+2026-02-17 11:12:50.297 DEBUG [http-nio-8080-exec-8] o.s.o.j.s.OpenEntityManagerInViewInterceptor - Closing JPA EntityManager in OpenEntityManagerInViewInterceptor
