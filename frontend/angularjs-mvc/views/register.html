@@ -1,0 +1,47 @@
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh">
+  <div class="card auth-card">
+    <div class="card-header axis-header text-center">
+      <h4>Register for Axis Employee Manager</h4>
+    </div>
+    <div class="card-body">
+      <div class="alert alert-danger" ng-if="vm.error">{{ vm.error }}</div>
+
+      <form ng-submit="vm.submit()">
+        <div class="mb-3">
+          <label class="form-label">Employee Full Name</label>
+          <input class="form-control" type="text" ng-model="vm.form.employeeName" ng-change="vm.generateUsername()" required />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Username (Auto-generated)</label>
+          <input class="form-control bg-light" type="text" ng-model="vm.form.username" readonly />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input class="form-control" type="email" ng-model="vm.form.email" required />
+          <small class="text-danger" ng-if="vm.validationErrors.email">{{ vm.validationErrors.email }}</small>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input class="form-control" type="password" ng-model="vm.form.password" required />
+          <small class="text-danger" ng-if="vm.validationErrors.password">{{ vm.validationErrors.password }}</small>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Confirm Password</label>
+          <input class="form-control" type="password" ng-model="vm.form.confirmPassword" required />
+        </div>
+
+        <button class="btn btn-success w-100" type="submit" ng-disabled="vm.loading">
+          {{ vm.loading ? 'Registering...' : 'Register' }}
+        </button>
+      </form>
+
+      <div class="text-center mt-3">
+        <a href="#/login">Already have an account? Login here</a>
+      </div>
+    </div>
+  </div>
+</div>

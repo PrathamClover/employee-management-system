@@ -1,0 +1,132 @@
+/* Axis Bank Theme Colors */
+:root {
+  --axis-blue: #e9afc4;
+  --axis-red: #FF6B6B;
+  --axis-teal: #4ECDC4;
+  --axis-yellow: #FFD166;
+  --axis-light: #F8F9FA;
+  --axis-dark: #343A40;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navbar Customization */
+.navbar-dark {
+  background: linear-gradient(135deg, var(--axis-blue) 0%, #2c5282 100%);
+}
+
+/* Card Styling */
+.card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Button Styling */
+.btn-primary {
+  background-color: var(--axis-red);
+  border-color: var(--axis-red);
+}
+
+.btn-primary:hover {
+  background-color: #ff5252;
+  border-color: #ff5252;
+}
+
+.btn-outline-primary {
+  color: var(--axis-blue);
+  border-color: var(--axis-blue);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--axis-blue);
+  border-color: var(--axis-blue);
+}
+
+/* Form Styling */
+.form-control:focus {
+  border-color: var(--axis-teal);
+  box-shadow: 0 0 0 0.2rem rgba(78, 205, 196, 0.25);
+}
+
+.form-select:focus {
+  border-color: var(--axis-teal);
+  box-shadow: 0 0 0 0.2rem rgba(78, 205, 196, 0.25);
+}
+
+/* Table Styling */
+.table thead th {
+  background-color: var(--axis-blue);
+  color: white;
+  border: none;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(78, 205, 196, 0.1);
+}
+
+/* Alert Styling */
+.alert-info {
+  background-color: rgba(78, 205, 196, 0.1);
+  border-color: var(--axis-teal);
+  color: var(--axis-blue);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--axis-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f3abcc;
+}
+
+/* DatePicker Customization */
+.react-datepicker {
+  font-family: inherit;
+}
+
+.react-datepicker__header {
+  background-color: var(--axis-teal);
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white;
+}
+
+.react-datepicker__day--selected {
+  background-color: var(--axis-red);
+}
+
+.react-datepicker__day--selected:hover {
+  background-color: #ff5252;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .card {
+    margin-bottom: 20px;
+  }
+}

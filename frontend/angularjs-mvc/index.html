@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" ng-app="employeeApp">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axis Employee Management - AngularJS MVC</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body ng-controller="MainController as main">
+  <div ng-include="'views/partials/navbar.html'"></div>
+
+  <main class="container-fluid mt-4">
+    <div ng-view></div>
+  </main>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular-route.min.js"></script>
+
+  <script src="app.js"></script>
+  <script src="config/routes.js"></script>
+
+  <script src="models/user.model.js"></script>
+  <script src="models/employee.model.js"></script>
+
+  <script src="services/http-interceptor.service.js"></script>
+  <script src="services/api.service.js"></script>
+  <script src="services/auth.service.js"></script>
+  <script src="services/employee.service.js"></script>
+
+  <script src="directives/file-model.directive.js"></script>
+
+  <script src="controllers/main.controller.js"></script>
+  <script src="controllers/login.controller.js"></script>
+  <script src="controllers/register.controller.js"></script>
+  <script src="controllers/dashboard.controller.js"></script>
+  <script src="controllers/employee-list.controller.js"></script>
+  <script src="controllers/employee-form.controller.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# backup.cnf (template)
+[client]
+user=root
+password=Niphad@123
+host=localhost
+port=3306

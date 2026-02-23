@@ -1,0 +1,86 @@
+:root {
+  --axis-pink: #e3137f;
+  --axis-red: #95054f;
+  --axis-light: #fdd5e5;
+}
+
+body {
+  background-color: var(--axis-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.axis-navbar {
+  background: linear-gradient(135deg, var(--axis-red), var(--axis-pink));
+}
+
+.axis-title {
+  color: #1e3a8a;
+}
+
+.axis-header {
+  background: linear-gradient(135deg, #f6a5cb, #764ba2);
+  color: #fff;
+}
+
+.auth-card {
+  width: 420px;
+}
+
+.employee-table {
+  overflow: hidden;
+}
+
+.table-header th {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+}
+
+.profile-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #fff;
+}
+
+.profile-image-large {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hobby-badge {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1040;
+}
+
+.modal-custom {
+  position: fixed;
+  z-index: 1050;
+  top: 50%;
+  left: 50%;
+  width: min(560px, calc(100vw - 2rem));
+  transform: translate(-50%, -50%);
+}
+
+.btn-close-xs {
+  transform: scale(0.6);
+}
+
+.form-card {
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}

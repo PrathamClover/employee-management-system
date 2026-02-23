@@ -1,0 +1,7 @@
+spring:
+  config:
+    activate:
+      on-profile: deployment
+
+app:
+  default-role: MANAGER

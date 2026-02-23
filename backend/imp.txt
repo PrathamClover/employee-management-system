@@ -1,0 +1,10 @@
+MPASSWORD="epairuoaaqglperl" 
+
+cd D:\clover3\employee-management-system\backend
+
+$env:MAIL_USERNAME="chandoreprathamesh@gmail.com"
+$env:MAIL_PASSWORD="epairuoaaqglperl"
+$env:MAIL_HOST="smtp.gmail.com"
+$env:MAIL_PORT="587"
+
+mvn spring-boot:run

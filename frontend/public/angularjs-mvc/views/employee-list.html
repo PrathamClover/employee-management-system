@@ -1,0 +1,151 @@
+<div class="py-4">
+  <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+    <div>
+      <h1 class="fw-bold axis-title">Employee Management</h1>
+      <p class="text-muted">Manage your employee database efficiently</p>
+    </div>
+
+    <div class="d-flex gap-2">
+      <button class="btn btn-outline-primary" ng-if="vm.canSendEmail()" ng-click="vm.showEmailModal = true">Send Email</button>
+      <a class="btn btn-danger" ng-if="vm.isAdmin()" href="#/employees/new">Add New Employee</a>
+    </div>
+  </div>
+
+  <div class="alert alert-danger" ng-if="vm.error">{{ vm.error }}</div>
+
+  <div class="card p-3 mb-3">
+    <div class="row g-3 align-items-center">
+      <div class="col-md-7">
+        <input class="form-control" placeholder="Search by name, PAN, city or gender" ng-model="vm.searchTerm" ng-change="vm.setPage(1)" />
+      </div>
+      <div class="col-md-5 text-md-end">
+        <button class="btn btn-sm btn-outline-secondary" ng-if="vm.searchTerm" ng-click="vm.clearSearch()">Clear</button>
+        <span class="badge text-bg-light ms-2">Total: {{ vm.filteredEmployees().length }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div ng-if="vm.loading" class="text-center py-5">
+    <div class="spinner-border text-primary" role="status"></div>
+    <p class="mt-3 text-muted">Loading employees...</p>
+  </div>
+
+  <div class="card employee-table" ng-if="!vm.loading">
+    <div class="table-responsive">
+      <table class="table table-hover mb-0">
+        <thead class="table-header">
+          <tr>
+            <th>Photo</th>
+            <th style="cursor: pointer" ng-click="vm.requestSort('name')">Employee Name</th>
+            <th style="cursor: pointer" ng-click="vm.requestSort('gender')">Gender</th>
+            <th style="cursor: pointer" ng-click="vm.requestSort('age')">Age</th>
+            <th>Hobbies</th>
+            <th>PAN</th>
+            <th>Address</th>
+            <th>Document</th>
+            <th class="text-center" ng-if="vm.isAdmin()">Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr ng-if="vm.pagedEmployees().length === 0">
+            <td class="text-center py-4" colspan="9">No employees found</td>
+          </tr>
+
+          <tr ng-repeat="employee in vm.pagedEmployees() track by employee.id">
+            <td>
+              <img class="profile-image" ng-src="{{ employee.profilePicPath ? vm.getUploadUrl(employee.profilePicPath) : 'https://via.placeholder.com/100/667eea/ffffff?text=EMP' }}" ng-click="vm.openImageModal(employee)" alt="Employee" />
+            </td>
+            <td>
+              <div class="fw-semibold">{{ employee.employeeName }}</div>
+              <small class="text-muted">{{ employee.birthdate | date:'dd-MMM-yyyy' }}</small>
+            </td>
+            <td>
+              <span class="badge" ng-class="{'text-bg-primary': employee.gender==='MALE', 'text-bg-danger': employee.gender==='FEMALE', 'text-bg-warning': employee.gender==='OTHER'}">
+                {{ employee.gender }}
+              </span>
+            </td>
+            <td>{{ vm.getAge(employee) }} years</td>
+            <td>
+              <span class="badge text-bg-light me-1" ng-repeat="hobby in employee.hobbies | limitTo:3 track by $index">{{ hobby }}</span>
+              <span class="badge text-bg-secondary" ng-if="employee.hobbies && employee.hobbies.length > 3">+{{ employee.hobbies.length - 3 }}</span>
+            </td>
+            <td><code>{{ vm.maskPan(employee.pan) }}</code></td>
+            <td>{{ vm.getFullAddress(employee) }}</td>
+            <td>
+              <a ng-if="employee.addressProofPath" ng-href="{{ vm.getUploadUrl(employee.addressProofPath) }}" target="_blank">{{ employee.addressProofType || 'View' }}</a>
+              <span class="text-muted" ng-if="!employee.addressProofPath">No document</span>
+            </td>
+            <td class="text-center" ng-if="vm.isAdmin()">
+              <a class="btn btn-sm btn-outline-primary me-2" ng-href="#/employees/edit/{{ employee.id }}">Edit</a>
+              <button class="btn btn-sm btn-outline-danger" ng-click="vm.openDeleteModal(employee)">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="d-flex justify-content-between align-items-center mt-4" ng-if="vm.filteredEmployees().length > vm.employeesPerPage">
+    <div class="text-muted">
+      Page {{ vm.currentPage }} of {{ vm.pageCount() }}
+    </div>
+    <div>
+      <button class="btn btn-outline-secondary btn-sm me-2" ng-click="vm.setPage(vm.currentPage - 1)" ng-disabled="vm.currentPage===1">Prev</button>
+      <button class="btn btn-outline-secondary btn-sm" ng-click="vm.setPage(vm.currentPage + 1)" ng-disabled="vm.currentPage===vm.pageCount()">Next</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop-custom" ng-if="vm.showDeleteModal || vm.showImageModal || vm.showEmailModal"></div>
+
+  <div class="modal-custom" ng-if="vm.showDeleteModal">
+    <div class="card p-3">
+      <h5 class="text-danger">Confirm Delete</h5>
+      <p>Are you sure you want to delete <strong>{{ vm.selectedEmployee.employeeName }}</strong>?</p>
+      <div class="text-end">
+        <button class="btn btn-light me-2" ng-click="vm.closeModals()">Cancel</button>
+        <button class="btn btn-danger" ng-click="vm.confirmDelete()">Delete Employee</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-custom" ng-if="vm.showImageModal">
+    <div class="card p-3 text-center">
+      <h5>Profile Picture</h5>
+      <img class="profile-image-large my-3" ng-src="{{ vm.selectedImageUrl }}" alt="Profile" />
+      <div>
+        <button class="btn btn-light me-2" ng-click="vm.closeModals()">Close</button>
+        <a class="btn btn-primary" ng-href="{{ vm.selectedImageUrl }}" target="_blank">Open in New Tab</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-custom" ng-if="vm.showEmailModal">
+    <div class="card p-3">
+      <h5>Send Email</h5>
+      <div class="alert" ng-class="vm.emailStatus.type==='success' ? 'alert-success' : 'alert-danger'" ng-if="vm.emailStatus">{{ vm.emailStatus.message }}</div>
+
+      <div class="mb-2">
+        <label class="form-label">To</label>
+        <input class="form-control" ng-model="vm.emailForm.to" placeholder="recipient1@example.com, recipient2@example.com" />
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Subject</label>
+        <input class="form-control" ng-model="vm.emailForm.subject" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" rows="4" ng-model="vm.emailForm.body"></textarea>
+      </div>
+
+      <div class="text-end">
+        <button class="btn btn-light me-2" ng-click="vm.closeModals()" ng-disabled="vm.isSendingEmail">Cancel</button>
+        <button class="btn btn-primary" ng-click="vm.sendEmail()" ng-disabled="vm.isSendingEmail">
+          {{ vm.isSendingEmail ? 'Sending...' : 'Send' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

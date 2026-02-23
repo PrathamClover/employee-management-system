@@ -1,0 +1,132 @@
+<div class="py-4">
+  <div class="card form-card">
+    <div class="card-header axis-header d-flex align-items-center justify-content-between">
+      <h4 class="mb-0">{{ vm.isEditMode ? 'Edit Employee' : 'Add New Employee' }}</h4>
+      <button class="btn btn-light btn-sm" ng-click="vm.cancel()">Back to List</button>
+    </div>
+
+    <div class="card-body">
+      <div class="alert alert-danger" ng-if="vm.error">{{ vm.error }}</div>
+
+      <form ng-submit="vm.submit()">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label class="form-label">First Name *</label>
+              <input class="form-control" ng-model="vm.form.firstName" maxlength="20" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Last Name *</label>
+              <input class="form-control" ng-model="vm.form.lastName" maxlength="20" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Birthdate *</label>
+              <input class="form-control" type="date" ng-model="vm.form.birthdate" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Gender *</label>
+              <div>
+                <label class="me-3"><input type="radio" ng-model="vm.form.gender" value="MALE" /> Male</label>
+                <label class="me-3"><input type="radio" ng-model="vm.form.gender" value="FEMALE" /> Female</label>
+                <label><input type="radio" ng-model="vm.form.gender" value="OTHER" /> Other</label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Hobbies</label>
+              <div class="mb-2">
+                <span class="badge hobby-badge me-1" ng-repeat="hobby in vm.form.hobbies track by $index">
+                  {{ hobby }}
+                  <button type="button" class="btn-close btn-close-white btn-close-xs ms-1" ng-click="vm.removeHobby(hobby)"></button>
+                </span>
+              </div>
+
+              <div class="mb-2">
+                <button type="button" class="btn btn-outline-primary btn-sm" ng-click="vm.showCustomHobbyInput = !vm.showCustomHobbyInput">Add Custom Hobby</button>
+              </div>
+
+              <div class="input-group mb-2" ng-if="vm.showCustomHobbyInput">
+                <input class="form-control" ng-model="vm.customHobbyInput" placeholder="Enter custom hobby" />
+                <button type="button" class="btn btn-primary" ng-click="vm.addCustomHobby()">Add</button>
+              </div>
+
+              <div class="row">
+                <div class="col-6" ng-repeat="hobby in vm.hobbiesOptions track by $index">
+                  <label><input type="checkbox" ng-checked="vm.form.hobbies.indexOf(hobby) >= 0" ng-click="vm.toggleHobby(hobby)" /> {{ hobby }}</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">PAN Number *</label>
+              <input class="form-control text-uppercase" ng-model="vm.form.pan" ng-change="vm.handlePanChange()" maxlength="10" required />
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label class="form-label">Address Line 1 *</label>
+              <input class="form-control" ng-model="vm.form.addr1" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Address Line 2</label>
+              <input class="form-control" ng-model="vm.form.addr2" />
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">City *</label>
+                <input class="form-control" ng-model="vm.form.city" required />
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label">State *</label>
+                <input class="form-control" ng-model="vm.form.state" required />
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">PIN Code *</label>
+              <input class="form-control" ng-model="vm.form.pin" ng-change="vm.handlePinChange()" maxlength="6" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Profile Picture</label>
+              <input class="form-control" type="file" accept="image/jpeg,image/png,image/jpg" file-model="vm.form.profilePic" />
+              <img class="profile-image-large mt-3" ng-src="{{ vm.getProfilePicUrl() }}" alt="Profile Preview" />
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Address Proof Type</label>
+                <select class="form-select" ng-model="vm.form.addressProofType">
+                  <option value="">Select proof type</option>
+                  <option value="AADHAAR">Aadhaar Card</option>
+                  <option value="PASSPORT">Passport</option>
+                  <option value="DRIVING_LICENSE">Driving License</option>
+                  <option value="VOTER_ID">Voter ID</option>
+                </select>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Address Proof Document</label>
+                <input class="form-control" type="file" accept=".jpg,.jpeg,.png,.pdf" file-model="vm.form.addressProof" />
+                <small class="text-muted" ng-if="vm.getDocumentName()">Current: {{ vm.getDocumentName() }}</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between mt-4">
+          <button type="button" class="btn btn-light" ng-click="vm.cancel()">Cancel</button>
+          <button type="submit" class="btn btn-primary" ng-disabled="vm.loading">
+            {{ vm.loading ? (vm.isEditMode ? 'Updating...' : 'Saving...') : (vm.isEditMode ? 'Update Employee' : 'Save Employee') }}
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

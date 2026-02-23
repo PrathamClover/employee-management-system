@@ -1,0 +1,29 @@
+<nav class="navbar navbar-expand-lg navbar-dark axis-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#/">Axis Employee Management</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" ng-class="{active: main.isActive('/')}" href="#/">Dashboard</a>
+        </li>
+        <li class="nav-item" ng-if="main.auth.user">
+          <a class="nav-link" ng-class="{active: main.isActive('/employees')}" href="#/employees">Employees</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center" ng-if="main.auth.user">
+        <span class="navbar-text me-3">Welcome, {{ main.auth.user.username }} ({{ main.auth.user.role }})</span>
+        <button class="btn btn-outline-light" ng-click="main.logout()">Logout</button>
+      </div>
+
+      <div class="d-flex" ng-if="!main.auth.user">
+        <a class="btn btn-outline-light me-2" href="#/login">Login</a>
+        <a class="btn btn-warning" href="#/register">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>

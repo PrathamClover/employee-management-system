@@ -1,0 +1,35 @@
+<div>
+  <h1 class="my-4 text-center axis-title">Employee Management Dashboard</h1>
+
+  <div class="alert alert-info text-center" ng-if="!vm.auth.user">
+    <h4>Welcome to Axis Employee Management System</h4>
+    <p>Please login or register to manage employees</p>
+  </div>
+
+  <div class="row g-3" ng-if="vm.auth.user">
+    <div class="col-md-4">
+      <div class="card text-center text-white bg-danger">
+        <div class="card-body">
+          <h5>Total Employees</h5>
+          <h2>{{ vm.stats.totalEmployees }}</h2>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center text-white bg-success">
+        <div class="card-body">
+          <h5>Male Employees</h5>
+          <h2>{{ vm.stats.maleCount }}</h2>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center text-dark bg-warning">
+        <div class="card-body">
+          <h5>Female Employees</h5>
+          <h2>{{ vm.stats.femaleCount }}</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

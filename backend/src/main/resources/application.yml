@@ -1,0 +1,82 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: employee-management
+  
+  # MySQL Configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/employeedb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true
+    username: root  # SPACE AFTER COLON
+    password: Niphad@123  # SPACE AFTER COLON
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      connection-timeout: 30000
+      maximum-pool-size: 10
+  
+  # JPA Configuration for MySQL
+  jpa:
+    
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        # Remove this if using database-platform above
+        dialect: org.hibernate.dialect.MySQLDialect  # Use MySQLDialect instead of MySQL8Dialect
+  
+  # SQL initialization
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+
+  # Mail (SMTP)
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+# Rest of your config
+app:
+  admin:
+    username: admin
+    email: admin@example.com
+    password: Admin@123
+    full-name: System Admin
+  jwt:
+    secret: axisbankemployeemanagementsystemsecretkey2023
+    expiration: 86400000
+  crypto:
+    request-key: "12345678901234567890123456789012"
+
+
+file:
+  upload-dir: ./uploads
+
+
+  
+# JWT Configuration
+jwt:
+  secret: your-secret-key-should-be-at-least-32-characters-long-for-security
+  expiration: 86400000 # 24 hours in milliseconds
+  token-prefix: "Bearer "
+  header-string: "Authorization"
+
+
+# Update logging
+logging:
+  level:
+    org.springframework.orm.jpa: DEBUG
+    org.springframework.jdbc: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE

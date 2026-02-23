@@ -1,0 +1,185 @@
+/* Axis Bank Pink Theme Colors */
+:root {
+  --axis-pink: #E3137F;
+  --axis-red: #95054f;       /* Main Axis Bank Pink */
+  --axis-light-pink: #FF69B4; /* Light Pink */
+  --axis-dark-pink: #C71585;  /* Dark Pink */
+  --axis-teal: #FF1493;       /* Changed to Deep Pink */
+  --axis-yellow: #FFB6C1;     /* Changed to Light Pink */
+  --axis-light: #fdd5e5;      /* Very Light Pink Background */
+  --axis-dark: #333333;       /* Dark text */
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--axis-light); /* Changed to light pink */
+}
+
+/* Navbar Customization - Pink Gradient */
+.navbar-dark {
+  background: linear-gradient(135deg, var(--axis-red)100%, var(--axis-red) 100%);
+}
+
+/* Card Styling */
+.card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(227, 19, 127, 0.1); /* Light pink border */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(227, 19, 127, 0.15);
+}
+
+/* Button Styling */
+.btn-primary {
+  background-color: var(--axis-pink);
+  border-color: var(--axis-pink);
+}
+
+.btn-primary:hover {
+  background-color: var(--axis-dark-pink);
+  border-color: var(--axis-dark-pink);
+}
+
+.btn-outline-primary {
+  color: var(--axis-pink);
+  border-color: var(--axis-pink);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--axis-pink);
+  border-color: var(--axis-pink);
+  color: white;
+}
+
+.btn-outline-danger {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Form Styling */
+.form-control:focus {
+  border-color: var(--axis-light-pink);
+  box-shadow: 0 0 0 0.2rem rgba(255, 105, 180, 0.25);
+}
+
+.form-select:focus {
+  border-color: var(--axis-light-pink);
+  box-shadow: 0 0 0 0.2rem rgba(255, 105, 180, 0.25);
+}
+
+/* Table Styling */
+.table thead th {
+  background-color: var(--axis-pink);
+  color: white;
+  border: none;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(227, 19, 127, 0.05); /* Light pink hover */
+}
+
+/* Alert Styling */
+.alert-info {
+  background-color: rgba(255, 182, 193, 0.1); /* Light pink */
+  border-color: var(--axis-light-pink);
+  color: var(--axis-pink);
+}
+
+.alert-danger {
+  background-color: rgba(220, 53, 69, 0.1);
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.alert-success {
+  background-color: rgba(40, 167, 69, 0.1);
+  border-color: #28a745;
+  color: #28a745;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--axis-pink);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--axis-dark-pink);
+}
+
+/* DatePicker Customization */
+.react-datepicker {
+  font-family: inherit;
+}
+
+.react-datepicker__header {
+  background-color: var(--axis-light-pink);
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white;
+}
+
+.react-datepicker__day--selected {
+  background-color: var(--axis-pink);
+}
+
+.react-datepicker__day--selected:hover {
+  background-color: var(--axis-dark-pink);
+}
+
+/* Badge Customization */
+.badge.bg-primary {
+  background-color: var(--axis-pink) !important;
+}
+
+.badge.bg-info {
+  background-color: var(--axis-light-pink) !important;
+}
+
+.badge.bg-danger {
+  background-color: #dc3545 !important;
+}
+
+.badge.bg-warning {
+  background-color: #ffc107 !important;
+}
+
+/* Container background */
+.container {
+  background-color: rgb(252, 230, 233);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .card {
+    margin-bottom: 20px;
+  }
+}

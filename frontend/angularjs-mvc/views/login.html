@@ -1,0 +1,30 @@
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh">
+  <div class="card auth-card">
+    <div class="card-header axis-header text-center">
+      <h4>Login to Axis Employee Manager</h4>
+    </div>
+    <div class="card-body">
+      <div class="alert alert-danger" ng-if="vm.error">{{ vm.error }}</div>
+
+      <form ng-submit="vm.submit()">
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input class="form-control" type="text" ng-model="vm.form.username" required />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input class="form-control" type="password" ng-model="vm.form.password" required />
+        </div>
+
+        <button class="btn btn-primary w-100" type="submit" ng-disabled="vm.loading">
+          {{ vm.loading ? 'Logging in...' : 'Login' }}
+        </button>
+      </form>
+
+      <div class="text-center mt-3">
+        <a href="#/register">Don't have an account? Register here</a>
+      </div>
+    </div>
+  </div>
+</div>
